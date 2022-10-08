@@ -25,8 +25,20 @@ A dump contains the database structure and data to be imported into a database s
 |3.||v1.0.1 no data <br/> - renamed language table to languages|Vanerin|
 |4.||v1.0.1 with seed data <br/> - renamed language table to languages|Vanerin|
 |5.||v3.0.0 no data|Vanerin|
-|7.||v3.1.0 no data <br/> - added saved_translation table|Vanerin|
+|6.||v3.1.0 no data <br/> - added saved_translation table|Vanerin|
+|7.||v3.1.0 with seed data <br/> - added saved_translation table|Vanerin|
 
 NOTE:
 * v1 = Closed Dictionary (old)
 * v3 = Public Dictionary (use this)
+
+## SQL Scripts
+Most of these files (except for those with business logic) are not necessarily needed as the Dump Files or MWB files are typically all we need.
+
+**Script Files:**
+|No.|File|Description|Contributor|
+|---|---|---|---|
+|1.||v1.0.1 Create Tables|Vanerin|
+|2.||v1.0.1 Seed Data|Vanerin|
+|3.||v3.0.0 Create Tables|Vanerin|
+|4.||v3.1.0 Create Tables <br/> - added saved_translation table|Vanerin|
