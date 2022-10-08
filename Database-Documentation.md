@@ -22,8 +22,10 @@ A dump contains the database structure and data to be imported into a database s
 |---|---|---|---|
 |1.||v1.0.0 no data|Vanerin|
 |2.||v1.0.0 with seed data|Vanerin|
-|3.||v1.0.1 no data, renamed language table|Vanerin|
-|4.||v1.0.1 with seed data, renamed language table|Vanerin|
+|3.||v1.0.1 no data <br/> - renamed language table to languages|Vanerin|
+|4.||v1.0.1 with seed data <br/> - renamed language table to languages|Vanerin|
+|5.||v3.0.0 no data|Vanerin|
+|7.||v3.1.0 no data <br/> - added saved_translation table|Vanerin|
 
 NOTE:
 * v1 = Closed Dictionary (old)
