@@ -2,7 +2,7 @@
 Link: https://dev.mysql.com/downloads/windows/installer/8.0.html
 
 **Steps to install:**
-1. Download (mysql-installer-web-community-8.0.30.0.msi)
+1. Download _mysql-installer-web-community-8.0.30.0.msi_
 2. Run the installer
 3. Installer > Choosing a Setup Type: choose "Full"
 4. ... mostly press next/finish/execute/etc
