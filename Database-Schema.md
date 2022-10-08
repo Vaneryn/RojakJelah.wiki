@@ -14,7 +14,7 @@ A dump contains the database structure and data to be imported into a database s
 **Dump Files:**
 |No.|File|Description|Contributor|
 |---|---|---|---|
-|1.||v1.1 no data|Vanerin|
-|1.||v1.1 no data, renamed language table|Vanerin|
-|1.||v1.1 with data|Vanerin|
-|1.||v1.1 with data, renamed language table|Vanerin|
+|1.||v1.0.0 no data|Vanerin|
+|2.||v1.0.1 no data, renamed language table|Vanerin|
+|3.||v1.0.0 with data|Vanerin|
+|4.||v1.0.1 with data, renamed language table|Vanerin|
