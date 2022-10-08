@@ -1,4 +1,5 @@
-This Wiki page contains documentation for RojakJeLah's database.
+# NOT FINALIZED, PLEASE DO NOT USE ANY FILES HERE YET
+This page contains documentation for RojakJeLah's database.
 
 # Dumps
 A dump contains the database structure and data to be imported into a database schema.
@@ -13,7 +14,7 @@ A dump contains the database structure and data to be imported into a database s
 **Dump Files:**
 |No.|File|Description|Contributor|
 |---|---|---|---|
-|1.||v1.1 empty schema|Vanerin|
-|1.||v1.1 empty schema|Vanerin|
-|1.||v1.1 empty schema|Vanerin|
-|1.||v1.1 empty schema|Vanerin|
+|1.||v1.1 no data|Vanerin|
+|1.||v1.1 no data, renamed language table|Vanerin|
+|1.||v1.1 with data|Vanerin|
+|1.||v1.1 with data, renamed language table|Vanerin|
