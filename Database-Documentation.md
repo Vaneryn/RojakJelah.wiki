@@ -33,7 +33,7 @@ NOTE:
 * v3 = Public Dictionary (use this)
 
 ## SQL Scripts
-Most of these files (except for those with business logic) are not necessarily needed as the Dump Files or MWB files are typically all we need.
+Most of these files are not necessarily needed as the Dump Files or MWB files are typically all we need.
 
 **Script Files:**
 |No.|File|Description|Contributor|
