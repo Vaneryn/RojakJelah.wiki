@@ -1,7 +1,7 @@
 # NOT FINALIZED, PLEASE DO NOT USE ANY FILES HERE YET
 This page contains documentation for RojakJeLah's database.
 
-# Dumps
+## Dumps
 A dump contains the database structure and data to be imported into a database schema.
 
 **Steps to import:**
