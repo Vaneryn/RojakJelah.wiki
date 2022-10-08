@@ -1,5 +1,11 @@
-# NOT FINALIZED, PLEASE DO NOT USE ANY FILES HERE YET
-This page contains documentation for RojakJeLah's database.
+## MySQL Installation
+Link: https://dev.mysql.com/downloads/windows/installer/8.0.html
+
+**Steps to install:**
+1. Download (mysql-installer-web-community-8.0.30.0.msi)
+2. Run the installer
+3. Installer > Choosing a Setup Type: choose "Full"
+4. ... mostly press next/finish/execute/etc
 
 ## Dumps
 A dump contains the database structure and data to be imported into a database schema.
