@@ -42,3 +42,5 @@ Most of these files are not necessarily needed as the Dump Files or MWB files ar
 |2.||v1.0.1 Seed Data|Vanerin|
 |3.||v3.0.0 Create Tables|Vanerin|
 |4.||v3.1.0 Create Tables <br/> - added saved_translation, particle, tone, and particle_combination tables|Vanerin|
+|5.||v3.1.0 Seed Data <br/> - added saved_translation, particle, tone, and particle_combination tables|Vanerin|
+|6.||v3.1.0 Select all relevant data from dictionary joined with related tables|Vanerin|
