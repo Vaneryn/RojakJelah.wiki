@@ -20,15 +20,16 @@ A dump contains the database structure and data to be imported into a database s
 **Dump Files:**
 |No.|File|Description|Contributor|
 |---|---|---|---|
-|1.||v1.0.0 no data|Vanerin|
-|2.||v1.0.0 with seed data|Vanerin|
-|3.||v1.0.1 no data <br/> - renamed language table to languages|Vanerin|
-|4.||v1.0.1 with seed data <br/> - renamed language table to languages|Vanerin|
-|5.||v3.0.0 no data|Vanerin|
-|6.||v3.1.0 no data <br/> - added saved_translation, particle, tone, and particle_combination tables|Vanerin|
-|7.||v3.1.0 with seed data <br/> - added saved_translation, particle, tone, and particle_combination tables <br/> - no more scope creep pls|Vanerin|
+|1.|-|v1.0.0 no data|Vanerin|
+|2.|-|v1.0.0 with seed data|Vanerin|
+|3.|-|v1.0.1 no data <br/> - renamed language table to languages|Vanerin|
+|4.|-|v1.0.1 with seed data <br/> - renamed language table to languages|Vanerin|
+|5.|-|v3.0.0 no data|Vanerin|
+|6.|[RojakJelah-v3.1.0-Empty-20221008](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/EYr0fgGBhvZLoYsA9IY8nKUBwbixVfWRZ5vYNIJ2D9Rxzw?e=3vapOS)|v3.1.0 no data <br/> - added saved_translation, particle, tone, and particle_combination tables|Vanerin|
+|7.|[RojakJelah-v3.1.0-Seeded-20221009](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/EeM4-KLCUhRNi-dF18IwbGoBvcKj7DYGJh5HECR64VWRLQ?e=9HRHuM)|v3.1.0 with seed data <br/> - added saved_translation, particle, tone, and particle_combination tables <br/> - no more scope creep pls|Vanerin|
 
 NOTE:
+* File (-) = unavailable or provided upon request
 * v1 = Closed Dictionary (old)
 * v3 = Public Dictionary (use this)
 
@@ -38,9 +39,14 @@ Most of these files are not necessarily needed as the Dump Files or MWB files ar
 **Script Files:**
 |No.|File|Description|Contributor|
 |---|---|---|---|
-|1.||v1.0.1 Create Tables|Vanerin|
-|2.||v1.0.1 Seed Data|Vanerin|
-|3.||v3.0.0 Create Tables|Vanerin|
-|4.||v3.1.0 Create Tables <br/> - added saved_translation, particle, tone, and particle_combination tables|Vanerin|
-|5.||v3.1.0 Seed Data <br/> - added saved_translation, particle, tone, and particle_combination tables|Vanerin|
-|6.||v3.1.0 Select all relevant data from dictionary joined with related tables|Vanerin|
+|1.|-|v1.0.1 Create Tables|Vanerin|
+|2.|-|v1.0.1 Seed Data|Vanerin|
+|3.|-|v3.0.0 Create Tables|Vanerin|
+|4.|[sql.createtables_v3.1.0](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/EQYv9Ny6IbxJuBuqrz-8jQsBzpOaLYxv9wSxskhG_qVX9w?e=OKx8rq)|v3.1.0 Create Tables <br/> - added saved_translation, particle, tone, and particle_combination tables|Vanerin|
+|5.|[sql.seeddata_v3.1.0](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/Eb0i5j4DbM5Fhz-qGUNCJiIBRkdtkRV8eD1bg2DGdjpDEg?e=k2Uk4E)|v3.1.0 Seed Data <br/> - added saved_translation, particle, tone, and particle_combination tables|Vanerin|
+|6.|[sql.show-joined-dictionary_v.3.1.0](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/EZUnX1Y1bGtGsqka1C6j0RAB77P7zYI2lh-xypIbchf6rQ?e=cgaam8)|v3.1.0 Select all relevant data from dictionary joined with related tables|Vanerin|
+
+NOTE:
+* File (-) = unavailable or provided upon request
+* v1 = Closed Dictionary (old)
+* v3 = Public Dictionary (use this)
