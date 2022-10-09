@@ -41,4 +41,4 @@ Most of these files are not necessarily needed as the Dump Files or MWB files ar
 |1.||v1.0.1 Create Tables|Vanerin|
 |2.||v1.0.1 Seed Data|Vanerin|
 |3.||v3.0.0 Create Tables|Vanerin|
-|4.||v3.1.0 Create Tables <br/> - added saved_translation, particle, and tone tables|Vanerin|
+|4.||v3.1.0 Create Tables <br/> - added saved_translation, particle, tone, and particle_combination tables <br/> - no more scope creep pls|Vanerin|
