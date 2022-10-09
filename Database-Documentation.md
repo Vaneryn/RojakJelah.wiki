@@ -42,9 +42,9 @@ Most of these files are not necessarily needed as the Dump Files or MWB files ar
 |1.|-|v1.0.1 Create Tables|Vanerin|
 |2.|-|v1.0.1 Seed Data|Vanerin|
 |3.|-|v3.0.0 Create Tables|Vanerin|
-|4.|[sql.createtables_v3.1.0](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/EQYv9Ny6IbxJuBuqrz-8jQsBzpOaLYxv9wSxskhG_qVX9w?e=OKx8rq)|v3.1.0 Create Tables <br/> - added saved_translation, particle, tone, and particle_combination tables|Vanerin|
-|5.|[sql.seeddata_v3.1.0](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/Eb0i5j4DbM5Fhz-qGUNCJiIBRkdtkRV8eD1bg2DGdjpDEg?e=k2Uk4E)|v3.1.0 Seed Data <br/> - added saved_translation, particle, tone, and particle_combination tables|Vanerin|
-|6.|[sql.show-joined-dictionary_v.3.1.0](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/EZUnX1Y1bGtGsqka1C6j0RAB77P7zYI2lh-xypIbchf6rQ?e=cgaam8)|v3.1.0 Select all relevant data from dictionary joined with related tables|Vanerin|
+|4.|[sql_createtables_v3.1.0](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/EQYv9Ny6IbxJuBuqrz-8jQsBzpOaLYxv9wSxskhG_qVX9w?e=OKx8rq)|v3.1.0 Create Tables <br/> - added saved_translation, particle, tone, and particle_combination tables|Vanerin|
+|5.|[sql_seeddata_v3.1.0](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/Eb0i5j4DbM5Fhz-qGUNCJiIBRkdtkRV8eD1bg2DGdjpDEg?e=k2Uk4E)|v3.1.0 Seed Data <br/> - added saved_translation, particle, tone, and particle_combination tables|Vanerin|
+|6.|[sql_show-joined-dictionary_v.3.1.0](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/EZUnX1Y1bGtGsqka1C6j0RAB77P7zYI2lh-xypIbchf6rQ?e=cgaam8)|v3.1.0 Select all relevant data from dictionary joined with related tables|Vanerin|
 
 NOTE:
 * File (-) = unavailable or provided upon request
