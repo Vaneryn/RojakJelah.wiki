@@ -97,7 +97,7 @@ Instead of:
     string query = "SELECT * FROM languages;";
     MySqlCommand cmd = new MySqlCommand(query, connection);
     MySqlDataAdapter adt = new MySqlDataAdapter(query, connection);
-    DataTable dt = new DataTable("CharacterInfo");
+    DataTable dt = new DataTable("Languages");
     adt.Fill(dt);
 
     conn.Close();
