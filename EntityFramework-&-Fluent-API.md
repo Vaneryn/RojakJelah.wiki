@@ -1,5 +1,5 @@
 ## EntityFramework
-An Object-Relational Mapping (ORM) framework. In a nutshell, it is used to map objects in your program with data in your database, replacing the manual writing of SQL scripts in your code, thus producing more clean and organized code.
+An Object-Relational Mapping (ORM) framework which lets you work with your database using an object-oriented approach. In a nutshell, it is used to map objects in your program with data in your database, replacing the manual writing of SQL scripts in your code, thus producing more clean and organized code.
 
 For more info:
 
