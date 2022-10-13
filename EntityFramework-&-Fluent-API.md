@@ -17,7 +17,7 @@ https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/relationship
 https://www.entityframeworktutorial.net/code-first/fluent-api-in-code-first.aspx
 
 ## EntityFramework Basic CRUD
-This guide will focus on basic CRUD operations using EntityFramework. For more info on EntityFramework or Fluent API, visit the links or watch tutorial videos.
+This guide will focus on basic CRUD (Create, Read, Update, Delete) operations using EntityFramework. For more info on EntityFramework or Fluent API, visit the links or watch tutorial videos.
 
 ### Entity class definition
 Let's use the Language entity as an example. This is the entity's class definition, Id refers to "language_id" and Name refers to "name" in its database table.
