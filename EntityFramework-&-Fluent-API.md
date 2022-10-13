@@ -16,7 +16,7 @@ https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/relationship
 
 https://www.entityframeworktutorial.net/code-first/fluent-api-in-code-first.aspx
 
-## EntityFramework CRUD
+## EntityFramework Basic CRUD
 This guide will focus on basic CRUD operations using EntityFramework. For more info on EntityFramework or Fluent API, visit the links or watch tutorial videos.
 
 ### Entity class definition
