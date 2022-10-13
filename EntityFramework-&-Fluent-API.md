@@ -91,7 +91,7 @@ You can do this:
 ```
 
 ### Read
-Directly access the Languages table via the context object.
+Directly access the Languages objects via the context object.
 
 Instead of:
 ```
