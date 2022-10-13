@@ -32,24 +32,30 @@ Let's use the Language entity as an example. This is the entity's class definiti
 ### Entity configuration
 We can use Fluent API to configure/map the properties of the entity.
 ```
-    public class WordConfiguration : EntityTypeConfiguration<Word>
+    public class LanguageConfiguration : EntityTypeConfiguration<Language>
     {
-        public WordConfiguration() : base()
+        public LanguageConfiguration() : base()
         {
-            ToTable("word");                // table name
-            HasKey<int>(x => x.Id);         // primary key
-            Property(x => x.Id)             // column mappings
-                .HasColumnName("word_id")
+            // Table name
+            ToTable("languages");
+
+            // Primary Key
+            HasKey<int>(x => x.Id);
+
+            // Column mappings
+            Property(x => x.Id)
+                .HasColumnName("language_id")
                 .HasDatabaseGeneratedOption(DatabaseGeneratedOption.Identity)
                 .IsRequired();
-            Property(x => x.WordValue)
-                .HasColumnName("word")
+
+            Property(x => x.Name)
+                .HasColumnName("name")
+                .HasMaxLength(50)
                 .IsRequired();
-            HasIndex(x => x.WordValue)      // indexes
+
+            // Indexes
+            HasIndex(x => x.Name)
                 .IsUnique();
-            HasRequired(x => x.Language)    // foreign keys
-                .WithMany()
-                .Map(x => x.MapKey("language_id"));
         }
     }
 ```
