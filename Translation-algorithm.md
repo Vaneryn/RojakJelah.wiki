@@ -4,6 +4,7 @@ The translator undergoes:
 1. Get input 
 1. **Input sanitization**
 1. **Tokenization & POS tagging**
+1. **Tokenizer corrector**
 1. **Morphological analyzing & translation**
 1. **Sentence composer**
 1. Output result
@@ -38,18 +39,29 @@ This entire sequence is documented here on the official Stanford NET NLP page: [
 
 Available tags can be referred from here: [POS Tag Cheatsheet](https://www.guru99.com/pos-tagging-chunking-nltk.html)
 
+## Tokenizer corrector
 The original tokenization require some fixes however, as it separates some characters dependent on other words like hyphens `part-of-speech` and apostrophes `Let's`. Therefore, it is required to check each token's content and perform the necessary fixes. A new array is needed to contain the new fixes. For each token content, if it:
 * **Is just a normal word**: Push it to the new array
 * **Is a hyphen (-)**: Ignore it and check the next token
 * **Contains apostrophe(')**: Append it to the previous token, remove the previous token added to the new array, and push the combined string to the new array
 
+Word shapes are also not captured and should be done in this section to determine the shape of the translation done later in **Sentence Composer** (ALLCAPS, Proper Nouns, MIXed). One way to do it is to use object structure. The object can have fields such as:
+* Word
+* Tag
+* Shape: value either AllCaps (AHHHHHHHH), Proper (Named Entities), or Normal (lowercase)
+
+For each token, if:
+* Word is all caps: Set shape to AllCaps
+* Word is mixed: Set shape to Proper
+* Others (lowercase): Set shape to Normal
+
 Results would look like this:
 
 **Before**
-> `[["Hello\UH", ",\,", "World\NN", ".\."], ["It\TAG1", "'s\TAG2", "your\TAG", .....]`
+> Original tagged array: `[["Hello\UH", ",\,", "World\NN", ".\."], ["It\TAG1", "'s\TAG2", "your\TAG", .....]`
 
 **After**
-> `[["Hello\UH", ",\,", "World\NN", ".\."], ["It's\TAG1", "your\TAG", .....]`
+> New array: `[[{word: "Hello", "tag": "UH", "shape": "Proper"}, ...], [{word: "It's", "tag": "TAG1", "shape": "Proper"}, .....]`
 
 ## Morphological analyzing & translation
 In this process, Stanford NLP will be used to tokenize and POS tag the input sentence. Tokenization basically means separating words from the input, and POS tagging identifies and labels a word's part of speech (noun? verb? adjective?).
