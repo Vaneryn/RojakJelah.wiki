@@ -45,7 +45,7 @@ The original tokenization require some fixes however, as it separates some chara
 * **Is a hyphen (-)**: Ignore it and check the next token
 * **Contains apostrophe(')**: Append it to the previous token, remove the previous token added to the new array, and push the combined string to the new array
 
-Word shapes are also not captured and should be done in this section to determine the shape of the translation done later in **Sentence Composer** (ALLCAPS, Proper Nouns, MIXed). One way to do it is to use object structure. The object can have fields such as:
+Word shapes are also not captured and should be done in this section to determine the shape of the translation (ALLCAPS, lowercase, MIXed/Mixed) done later in **Sentence Composer**. One way to do it is to use object structure. The object can have fields such as:
 * Word
 * Tag
 * Shape: value either AllCaps (AHHHHHHHH), Proper (Named Entities), or Normal (lowercase)
