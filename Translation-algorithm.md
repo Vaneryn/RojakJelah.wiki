@@ -32,6 +32,7 @@ Tokenization is accomplished simply by using the provided `tokenizeText()` funct
 **After**
 > `[["Hello", ",", "World", "."], ["It", "'s", "your", "fabulous", "homie", ",", "Jack", "!"]]`
 
+A/N: Not used for now
 Immediately after that, the POS tagging process uses another method, `tagSentence()` to append each word's part of speech at the end of their strings, separated by '\\':
 > `[["Hello\UH", ",\,", "World\NN", ".\."], ["It\TAG", "'s\TAG", "your\TAG", "fabulous\TAG", "homie\TAG", ",\,", "Jack\TAG", "!\."]]`
 
