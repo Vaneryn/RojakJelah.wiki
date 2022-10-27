@@ -4,7 +4,7 @@ The translator undergoes:
 1. Get input 
 1. **Input sanitization**
 1. **Tokenization & POS tagging**
-1. **Tokenizer corrector**
+1. **Tokenization corrector**
 1. **Morphological analyzing & translation**
 1. **Sentence composer**
 1. Output result
@@ -39,8 +39,8 @@ This entire sequence is documented here on the official Stanford NET NLP page: [
 
 Available tags can be referred from here: [POS Tag Cheatsheet](https://www.guru99.com/pos-tagging-chunking-nltk.html)
 
-## Tokenizer corrector
-The original tokenization require some fixes however, as it separates some characters dependent on other words like hyphens `part-of-speech` and apostrophes `Let's`. Therefore, it is required to check each token's content and perform the necessary fixes. A new array is needed to contain the new fixes. For each token content, if it:
+## Tokenization corrector
+The original tokenization require some fixes however, as it separates some characters dependent on other words like hyphens `part-of-speech` and apostrophes `Let's`. Therefore, this process checks each token's content and perform the necessary fixes. A new array is needed to contain the new fixes. For each token content, if it:
 * **Is just a normal word**: Push it to the new array
 * **Is a hyphen (-)**: Ignore it and check the next token
 * **Contains apostrophe(')**: Append it to the previous token, remove the previous token added to the new array, and push the combined string to the new array
