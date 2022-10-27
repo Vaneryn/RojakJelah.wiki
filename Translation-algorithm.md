@@ -31,14 +31,17 @@ Tokenization is accomplished simply by using the provided `tokenizeText()` funct
 **After**
 > `[["Hello", ",", "World", "."] ["It", "'s", "your", "fabulous", "homie", ",", "Jack", "!"]]`
 
-
-
 Immediately after that, the POS tagging process uses another method, `tagSentence()` to append each word's part of speech at the end of their strings, separated by '\':
 > `[["Hello\UH", ",\,", "World\NN", ".\."] ["It\TAG", "'s\TAG", "your\TAG", "fabulous\TAG", "homie\TAG", ",\,", "Jack\TAG", "!\."]]`
 
 This entire sequence is documented here on the official Stanford NET NLP page: [POS Tagging using Stanford NLP](http://sergey-tihon.github.io/Stanford.NLP.NET/#/other/POSTagger)
 
 Available tags can be referred from here: [POS Tag Cheatsheet](https://www.guru99.com/pos-tagging-chunking-nltk.html)
+
+The original tokenization require some fixes however, as it separates some characters dependent on other words like hyphens `part-of-speech` and apostrophes `Let's`. Therefore, it is required to check each token's content and perform the necessary fixes. A new array is needed to contain the new fixes. For each token content, if it:
+* **Is just a normal word**: Push it to the new array
+* **Is a hyphen (-)**: Ignore it and check the next token
+* **Contains apostrophe(')**: Append it to the previous token, remove the previous token added to the new array, and push the combined string to the new array
 
 ## Morphological analyzing & translation
 ## Sentence composer
