@@ -15,10 +15,10 @@ Processes will be divided into sections so process change can be illustrated. We
 In this process, inputs are simply sanitized before moving on to the next process. Symbols and whitespaces are trimmed:
 
 **Before**
-> "   !@Hello, World. It's your fabulous homie, Jack. !"
+> "   !@Hello, World. It's your fabulous homie, Jack! ."
 
 **After**
-> "Hello, World. It's your fabulous homie, Jack."
+> "Hello, World. It's your fabulous homie, Jack!"
 
 ## Tokenization & POS tagging
 In this process, Stanford NLP will be used to tokenize and POS tag the input sentence. Tokenization basically means separating words from the input, and POS tagging identifies and labels a word's part of speech (noun? verb? adjective?).
@@ -26,10 +26,17 @@ In this process, Stanford NLP will be used to tokenize and POS tag the input sen
 Tokenization is accomplished simply by using the provided `tokenizeText()` function, and the returned result will be a multidimensional array: an array of sentences consisting of arrays of words dubbed as **tokens**. Note: IIRC, they are actually ArrayList, but for the sake of visualization I'll call them as arrays here.
 
 **Before**
-> "Hello, World. It's your fabulous homie, Jack."
+> "Hello, World. It's your fabulous homie, Jack!"
 
 **After**
-> `[["Hello", ",", "World", "."] ["It", "'s", "your", "fabulous", "homie", ",", "Jack", "."]]`
+> `[["Hello", ",", "World", "."] ["It", "'s", "your", "fabulous", "homie", ",", "Jack", "!"]]`
+
+
+Immediately after that, the POS tagging process uses another method, `tagSentence()` to append each word's part of speech at the end of their strings, separated by '\':
+> `[["Hello\UH", ",\,", "World\NN", ".\."] ["It\TAG", "'s\TAG", "your\TAG", "fabulous\TAG", "homie\TAG", ",\,", "Jack\TAG", "!\."]]`
+
+Available tags can be referred from here: [POS Tag Cheatsheet](https://www.guru99.com/pos-tagging-chunking-nltk.html)
+
 ## Morphological analyzing & translation
 ## Sentence composer
  
