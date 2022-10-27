@@ -64,9 +64,7 @@ Results would look like this:
 > New array: `[[{word: "Hello", "tag": "UH", "shape": "Proper"}, ...], [{word: "It's", "tag": "TAG1", "shape": "Proper"}, .....]`
 
 ## Morphological analyzing & translation
-In this process, Stanford NLP will be used to tokenize and POS tag the input sentence. Tokenization basically means separating words from the input, and POS tagging identifies and labels a word's part of speech (noun? verb? adjective?).
-
-Tokenization is accomplished simply by using the provided `tokenizeText()` function, and the returned result will be a multidimensional array: an array of sentences consisting of arrays of words dubbed as **tokens**. Note: IIRC, they are actually ArrayList, but for the sake of visualization I'll call them as arrays here.
+In this process, multi-word phrases will be analyzed and matched with translations in the DB.
 
 ## Sentence composer
  
