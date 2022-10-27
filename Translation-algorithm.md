@@ -2,7 +2,7 @@ This page explains the translation algorithm developed by Zhe Yuan. Similarly to
 
 The translator undergoes:
 1. Get input 
-1. **Content capturing & sanitization**
+1. **Input sanitization**
 1. **Tokenization & POS tagging**
 1. **Morphological analyzing & translation**
 1. **Sentence composer**
