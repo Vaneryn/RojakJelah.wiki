@@ -21,6 +21,15 @@ In this process, inputs are simply sanitized before moving on to the next proces
 > "Hello, World. It's your fabulous homie, Jack."
 
 ## Tokenization & POS tagging
+In this process, Stanford NLP will be used to tokenize and POS tag the input sentence. Tokenization basically means separating words from the input, and POS tagging identifies and labels a word's part of speech (noun? verb? adjective?).
+
+Tokenization is accomplished simply by using the provided `tokenizeText()` function, and the returned result will be a multidimensional array: an array of sentences consisting of arrays of words dubbed as **tokens**. Note: IIRC, they are actually ArrayList, but for the sake of visualization I'll call them as arrays here.
+
+**Before**
+> "Hello, World. It's your fabulous homie, Jack."
+
+**After**
+> `[["Hello", ",", "World", "."] ["It", "'s", "your", "fabulous", "homie", ",", "Jack", "."]]`
 ## Morphological analyzing & translation
 ## Sentence composer
  
