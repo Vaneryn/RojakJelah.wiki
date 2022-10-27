@@ -29,10 +29,10 @@ Tokenization is accomplished simply by using the provided `tokenizeText()` funct
 > "Hello, World. It's your fabulous homie, Jack!"
 
 **After**
-> `[["Hello", ",", "World", "."] ["It", "'s", "your", "fabulous", "homie", ",", "Jack", "!"]]`
+> `[["Hello", ",", "World", "."], ["It", "'s", "your", "fabulous", "homie", ",", "Jack", "!"]]`
 
 Immediately after that, the POS tagging process uses another method, `tagSentence()` to append each word's part of speech at the end of their strings, separated by '\':
-> `[["Hello\UH", ",\,", "World\NN", ".\."] ["It\TAG", "'s\TAG", "your\TAG", "fabulous\TAG", "homie\TAG", ",\,", "Jack\TAG", "!\."]]`
+> `[["Hello\UH", ",\,", "World\NN", ".\."], ["It\TAG", "'s\TAG", "your\TAG", "fabulous\TAG", "homie\TAG", ",\,", "Jack\TAG", "!\."]]`
 
 This entire sequence is documented here on the official Stanford NET NLP page: [POS Tagging using Stanford NLP](http://sergey-tihon.github.io/Stanford.NLP.NET/#/other/POSTagger)
 
@@ -43,6 +43,18 @@ The original tokenization require some fixes however, as it separates some chara
 * **Is a hyphen (-)**: Ignore it and check the next token
 * **Contains apostrophe(')**: Append it to the previous token, remove the previous token added to the new array, and push the combined string to the new array
 
+Results would look like this:
+
+**Before**
+> `[["Hello\UH", ",\,", "World\NN", ".\."], ["It\TAG1", "'s\TAG2", "your\TAG", .....]`
+
+**After**
+> `[["Hello\UH", ",\,", "World\NN", ".\."], ["It's\TAG1", "your\TAG", .....]`
+
 ## Morphological analyzing & translation
+In this process, Stanford NLP will be used to tokenize and POS tag the input sentence. Tokenization basically means separating words from the input, and POS tagging identifies and labels a word's part of speech (noun? verb? adjective?).
+
+Tokenization is accomplished simply by using the provided `tokenizeText()` function, and the returned result will be a multidimensional array: an array of sentences consisting of arrays of words dubbed as **tokens**. Note: IIRC, they are actually ArrayList, but for the sake of visualization I'll call them as arrays here.
+
 ## Sentence composer
  
