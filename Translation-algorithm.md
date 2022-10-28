@@ -115,3 +115,6 @@ Then, the chosen conversation tone from the translator's dropdown will be retrie
 
 **After**
 > Eh, selamat pagi oh. It's your fabulous homie, Jack!
+
+If the selected combination from DB does not have a prefix, capitalize the first word.
+> Selamat pagi oh. It's your fabulous homie, Jack!
