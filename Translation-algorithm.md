@@ -69,7 +69,7 @@ Results would look like this:
 ## Morphological analyzing & translation
 In this process, multi-word phrases will be analyzed and matched with translations in the DB.
 
-The token array length for the first sentence is recorded into a variable, `ngram`, as a counter. Then, the following series of process is done:
+The max word length that exist inside the database is recorded into a variable, `ngram`, as a counter. Then, the following series of process is done:
 1. From the first token, the text of the next `ngram` number of tokens is strung together into a new string. 
 ```
 e.g. ngram = 3
