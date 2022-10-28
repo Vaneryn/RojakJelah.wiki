@@ -76,7 +76,7 @@ e.g. ngram = 3
 
 First sentence array: [{word: "Hello", "tag": "UH", "shape": "Proper"}, {word: ",", "tag": ",", "shape": "Normal"}, {word: "World", "tag": "NN", "shape": "Proper"}, ...]
 
-New String: Hello, World (notice it did not include '.')
+New String: Hello, World (notice it did not include '.' cos it's the 4th token)
 ```
 2. The combined string is toLowerCase'd and check for matches in the DB. 
 3. If no match is found from the DB, `ngram` is subtracted by 1 and the the process repeats from 1.
@@ -98,4 +98,12 @@ Results will look like this:
 >[[{word: "selamat pagi", "tag": "UH", "shape": "Proper", {word: ".", "tag": ".", "shape": "Normal"}], [{word: "It's", "tag": "TAG1", "shape": "Proper"}, .....]
 
 ## Sentence composer
- 
+Lastly, this process composes every token from the final translation array and adds on additional terms to make it sound more Rojak. 
+
+The text of each token is checked before before appending to the new string. If the text is a punctuation (symbols), the text would be appended without a space to the new string, otherwise text would be appended with a space to the new string. The shape of the text will be transformed based on the `shape` field saved beforehand.
+
+**Before**
+>[[{word: "selamat pagi", "tag": "UH", "shape": "Proper", {word: ".", "tag": ".", "shape": "Normal"}], [{word: "It's", "tag": "TAG1", "shape": "Proper"}, .....]
+
+**After**
+> Selamat pagi. It's your fabulous homie, Jack!
