@@ -69,5 +69,7 @@ Results would look like this:
 ## Morphological analyzing & translation
 In this process, multi-word phrases will be analyzed and matched with translations in the DB.
 
+For each sentence, the first item of their token array is pointed. The token array length is recorded into a variable, `ngram`, as a counter.
+
 ## Sentence composer
  
