@@ -8,3 +8,5 @@
 * [EntityFramework](https://github.com/Kyewn/RojakJelah/wiki/EntityFramework-&-Fluent-API#entityframework)
 * [Fluent API](https://github.com/Kyewn/RojakJelah/wiki/EntityFramework-&-Fluent-API#fluent-api)
 * [EntityFramework Basic CRUD](https://github.com/Kyewn/RojakJelah/wiki/EntityFramework-&-Fluent-API#entityframework-basic-crud)
+
+### [Translation algorithm](https://github.com/Kyewn/RojakJelah/wiki/Translation-algorthm)
