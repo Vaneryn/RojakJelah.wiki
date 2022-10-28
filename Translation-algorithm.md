@@ -48,7 +48,7 @@ The original tokenization require some fixes however, as it separates some chara
 * **Is a hyphen (-)**: Ignore it and check the next token
 * **Contains apostrophe(')**: Append it to the previous token, remove the previous token added to the new array, and push the combined string to the new array
 
-Word shapes are also not captured and should be done in this section to determine the shape of the translation (ALLCAPS, lowercase, MIXed/Mixed) done later in **Sentence Composer**. One way to do it is to use object structure. The object can have fields such as:
+Word shapes are also not captured and should be done in this section to determine the shape of the translation (ALLCAPS, lowercase, MIXed/Mixed) done later in **Translation**. One way to do it is to use object structure. The object, let's say `Token`, can have fields such as:
 * Word
 * Tag
 * Shape: value either AllCaps (AHHHHHHHH), Proper (Named Entities), or Normal (lowercase)
@@ -69,7 +69,33 @@ Results would look like this:
 ## Morphological analyzing & translation
 In this process, multi-word phrases will be analyzed and matched with translations in the DB.
 
-For each sentence, the first item of their token array is pointed. The token array length is recorded into a variable, `ngram`, as a counter.
+The token array length for the first sentence is recorded into a variable, `ngram`, as a counter. Then, the following series of process is done:
+1. From the first token, the text of the next `ngram` number of tokens is strung together into a new string. 
+```
+e.g. ngram = 3
+
+First sentence array: [{word: "Hello", "tag": "UH", "shape": "Proper"}, {word: ",", "tag": ",", "shape": "Normal"}, {word: "World", "tag": "NN", "shape": "Proper"}, ...]
+
+New String: Hello, World (notice it did not include '.')
+```
+2. The combined string is toLowerCase'd and check for matches in the DB. 
+3. If no match is found from the DB, `ngram` is subtracted by 1 and the the process repeats from 1.
+4. If there is a match from the DB, if:
+* It has a single match: Use that match
+* It has multiple matches: Randomly pick a match
+5. Save the matched translation into a new array, along with its shape. If the translation is a phrase, save the first word's shape.
+6. Remove `ngram` number of tokens from the source array.
+7. Process repeats from 1.
+
+Once the end of the token array is reached, the process restarts using the next sentence array.
+
+Results will look like this:
+
+**Before**
+> [[{word: "Hello", "tag": "UH", "shape": "Proper"}, {word: ",", "tag": ",", "shape": "Normal"}, {word: "World", "tag": "NN", "shape": "Proper"}, ...], [{word: "It's", "tag": "TAG1", "shape": "Proper"}, .....]]
+
+**After**
+>[[{word: "selamat pagi", "tag": "UH", "shape": "Proper", {word: ".", "tag": ".", "shape": "Normal"}], [{word: "It's", "tag": "TAG1", "shape": "Proper"}, .....]
 
 ## Sentence composer
  
