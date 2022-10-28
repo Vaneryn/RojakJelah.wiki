@@ -100,10 +100,18 @@ Results will look like this:
 ## Sentence composer
 Lastly, this process composes every token from the final translation array and adds on additional terms to make it sound more Rojak. 
 
-The text of each token is checked before before appending to the new string. If the text is a punctuation (symbols), the text would be appended without a space to the new string, otherwise text would be appended with a space to the new string. The shape of the text will be transformed based on the `shape` field saved beforehand.
+The text of each token is checked before before appending to the new string. If the text is a punctuation (symbols), the text would be appended without a space to the new string, otherwise text would be appended with a space to the new string. The shape of the text will be transformed based on the `shape` field saved beforehand. If the token is the first token of the first token array, the text will not be transformed for the sake of the next process.
 
 **Before**
 >[[{word: "selamat pagi", "tag": "UH", "shape": "Proper", {word: ".", "tag": ".", "shape": "Normal"}], [{word: "It's", "tag": "TAG1", "shape": "Proper"}, .....]
 
 **After**
-> Selamat pagi. It's your fabulous homie, Jack!
+> selamat pagi. It's your fabulous homie, Jack!
+
+Then, the chosen conversation tone from the translator's dropdown will be retrieved and used to find a random entry of prefix and postfix that matches the selected tone. Then, the prefix will be attached to the front of the first sentence and the postfix will be attached to the end of the first sentence before the punctuation.
+
+**Before**
+> selamat pagi. It's your fabulous homie, Jack!
+
+**After**
+> Eh, selamat pagi oh. It's your fabulous homie, Jack!
