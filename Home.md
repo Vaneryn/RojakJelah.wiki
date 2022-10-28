@@ -9,4 +9,9 @@
 * [Fluent API](https://github.com/Kyewn/RojakJelah/wiki/EntityFramework-&-Fluent-API#fluent-api)
 * [EntityFramework Basic CRUD](https://github.com/Kyewn/RojakJelah/wiki/EntityFramework-&-Fluent-API#entityframework-basic-crud)
 
-### [Translation algorithm](https://github.com/Kyewn/RojakJelah/wiki/Translation-algorthm)
+### [Translation algorithm](https://github.com/Vaneryn/RojakJelah/wiki/Translation-algorithm)
+* [Input sanitization](https://github.com/Vaneryn/RojakJelah/wiki/Translation-algorithm#input-sanitization)
+* [Tokenization & POS Tagging](https://github.com/Vaneryn/RojakJelah/wiki/Translation-algorithm#tokenization--pos-tagging)
+* [Tokenization corrector](https://github.com/Vaneryn/RojakJelah/wiki/Translation-algorithm#tokenization-corrector)
+* [Morphological analyzer and translation](https://github.com/Vaneryn/RojakJelah/wiki/Translation-algorithm#morphological-analyzing--translation)
+* [Sentence composer](https://github.com/Vaneryn/RojakJelah/wiki/Translation-algorithm#sentence-composer)
