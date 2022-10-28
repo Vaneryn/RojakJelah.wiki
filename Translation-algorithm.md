@@ -92,7 +92,7 @@ Once the end of the token array is reached, the process restarts using the next 
 Results will look like this:
 
 **Before**
->[[{word: "Hello", "tag": "UH", "shape": "Proper"}, {word: ",", "tag": ",", "shape": "Normal"}, {word: "World", "tag": "NN", "shape": "Proper"}, ...], [{word: "It's", "tag": "TAG1", "shape": "Proper"}, .....]]
+>[[{word: "Hello", "tag": "UH", "shape": "Proper"}, {word: ",", "tag": ",", "shape": "Normal"}, {word: "World", "tag": "NN", "shape": "Proper"}, ...], [{word: "It's", "tag": "TAG1", "shape": "Proper"}, .....]
 
 **After**
 >[[{word: "selamat pagi", "tag": "UH", "shape": "Proper", {word: ".", "tag": ".", "shape": "Normal"}], [{word: "It's", "tag": "TAG1", "shape": "Proper"}, .....]
