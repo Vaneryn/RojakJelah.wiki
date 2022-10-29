@@ -92,10 +92,10 @@ Once the end of the token array is reached, the process restarts using the next 
 Results will look like this:
 
 **Before**
-> New tagged array: [[{word: "Hello", "tag": "UH", "shape": "Proper"}, {word: ",", "tag": ",", "shape": "Normal"}, {word: "World", "tag": "NN", "shape": "Proper"}, ...], [{word: "It's", "tag": "TAG1", "shape": "Proper"}, .....]
+> New tagged array: `[[{word: "Hello", "tag": "UH", "shape": "Proper"}, {word: ",", "tag": ",", "shape": "Normal"}, {word: "World", "tag": "NN", "shape": "Proper"}, ...], [{word: "It's", "tag": "TAG1", "shape": "Proper"}, .....]]`
 
 **After**
-> New translation array: [[{word: "selamat pagi", "tag": "UH", "shape": "Proper", {word: ".", "tag": ".", "shape": "Normal"}], [{word: "It's", "tag": "TAG1", "shape": "Proper"}, .....]
+> New translation array: `[[{word: "selamat pagi", "tag": "UH", "shape": "Proper", {word: ".", "tag": ".", "shape": "Normal"}], [{word: "It's", "tag": "TAG1", "shape": "Proper"}, .....]]`
 
 ## Sentence composer
 Lastly, this process composes every token from the final translation array and adds on additional terms to make it sound more Rojak. 
