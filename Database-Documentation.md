@@ -27,6 +27,8 @@ A dump contains the database structure and data to be imported into a database s
 |5.|-|v3.0.0 no data|Vanerin|
 |6.|[RojakJelah-v3.1.0-Empty-20221008](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/EYr0fgGBhvZLoYsA9IY8nKUBwbixVfWRZ5vYNIJ2D9Rxzw?e=3vapOS)|v3.1.0 no data <br/> - added saved_translation, particle, tone, and particle_combination tables|Vanerin|
 |7.|[RojakJelah-v3.1.0-Seeded-20221009](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/EeM4-KLCUhRNi-dF18IwbGoBvcKj7DYGJh5HECR64VWRLQ?e=9HRHuM)|v3.1.0 with seed data <br/> - added saved_translation, particle, tone, and particle_combination tables <br/> - no more scope creep pls|Vanerin|
+|8.|-|v3.1.1 no data|Vanerin|
+|9.|-|v3.1.1 with seed data <br/> **users** <br/> - changed password length to CHAR(48) <br/> - changed system account password <br/> **roles** <br/> - removed "Moderator" role|Vanerin|
 
 NOTE:
 * File (-) = unavailable or provided upon request
