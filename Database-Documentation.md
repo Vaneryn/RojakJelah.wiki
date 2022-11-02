@@ -30,7 +30,7 @@ A dump contains the database structure and data to be imported into a database s
 |8.|-|v3.1.1 no data|Vanerin|
 |9.|-|v3.1.1 with seed data <br/> **users** <br/> - changed password length to CHAR(48) <br/> - changed system account password <br/> **roles** <br/> - removed "Moderator" role|Vanerin|
 |10.|[RojakJelah-v3.1.2-Empty-20221031](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/EXdK_InIe5JFndEcFCQoGikB4aFBGfyFZ5KZ0lpIPyjv3g?e=ASbbnX)|v3.1.2 no data|Vanerin|
-|11.|[RojakJelah-v3.1.2-Seeded-20221031](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/EYSRGBJWrNNJsK82mPieY1kBtZSkEvOCX9v0x-zsUZ1IRQ?e=cvMRVi)|v3.1.2 with seed data <br/> **users** <br/> - changed username collation to utf8_bin to enable case sensitivity|Vanerin|
+|11.|[RojakJelah-v3.1.2-Seeded-20221031](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/EYSRGBJWrNNJsK82mPieY1kBtZSkEvOCX9v0x-zsUZ1IRQ?e=cvMRVi)|v3.1.2 with seed data <br/> **users** <br/> - changed username collation to utf8_bin to enable case sensitivity <br/> - added an Admin and a User account for testing purposes|Vanerin|
 
 NOTE:
 * File (-) = unavailable or provided upon request
@@ -52,6 +52,7 @@ Most of these files are not necessarily needed as the Dump Files or MWB files ar
 |7.|-|v3.1.1 Create Tables <br/> **users** <br/> - changed password length to CHAR(48)|Vanerin|
 |8.|-|v3.1.1 Seed Data|Vanerin|
 |9.|-|v3.1.2 Create Tables <br/> **users** <br/> - changed username collation to utf8_bin to enable case sensitivity|Vanerin|
+|10.|-|v3.1.2 Seed Data <br/> **users** <br/> - added an Admin and a User account for testing purposes|Vanerin|
 
 NOTE:
 * File (-) = unavailable or provided upon request
