@@ -23,7 +23,7 @@ Directory.SetCurrentDirectory(curDir);
 ```
 
 ### Method 2: Get the file paths of the specific models we need, then set the paths for the annotators' model
-This is a little harder to set up because we need to know what combinations of annotators are required (certain annotators depend on others, e.g. NER depends on Lemma). Still, I recommend this method as we only load the specific models we need.
+This is a little harder to set up because we need to know what combinations of annotators are required (certain annotators depend on others, e.g. NER depends on Lemma) and which models to load. Still, I recommend this method as we only load the specific models we need.
 
 ```
 // Root directory & models directory
