@@ -40,6 +40,9 @@ props.setProperty("annotators", "tokenize, pos");
 // Customize the annotator options
 props.setProperty("tokenize.options", "splitHyphenated=false,americanize=false");
 props.setProperty("pos.model", postaggerModel);
+
+// Build pipeline
+var pipeline = new StanfordCoreNLP(props);
 ```
 
 ## Annotators tested
