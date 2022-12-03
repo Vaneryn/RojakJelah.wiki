@@ -36,6 +36,7 @@ A dump contains the database structure and data to be imported into a database s
 |14.|[RojakJelah-v3.1.4-Seeded-20221111](https://drive.google.com/file/d/1a0O9Abmivwe1Jc65sQL4x4m8K0o550jh/view?usp=share_link)|v3.1.4 with seed data <br/> **report** <br/> - modified `dictionary_entry_id` column from required to optional<br/> - added new (`modified_by`, `modification_date`) fields |Oowu|
 |15.|[RojakJelah-v3.1.5-Seeded-20221116](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/EZuK6Jn3X7NCpJ-e-GoIDUgBEWd-396BQK8F_2Z-Apj6ww?e=Laz3XZ)|v3.1.5 with seed data <br/> **report** <br/> - changed `created_by` and `modified_by` columns to be nullable <br/> **suggestion** <br/> - changed `created_by` and `modified_by` columns to be nullable|Vanerin|
 |16.|[RojakJelah-v3.1.6-Seeded-20221116](https://drive.google.com/file/d/1fp0E76UAFtEgqGO0q7koBHWWQpFR5XVQ/view?usp=share_link)|v3.1.6 with seed data <br/> **dictionary_entry** <br/> - changed `created_by` and `modified_by` columns to be nullable for suggestion approving process (suggestion creator could be null)|Oowu|
+|17.|[RojakJelah-v3.2.0-Seeded-20221128](https://kdupg-my.sharepoint.com/:u:/g/personal/0205096_student_kdupg_edu_my/Ea3sUUP0TUlNm89k8Qrp5pAB6Jgm8yM6s-7dfNFjMbZqmA?e=mPlHOq)|v3.2.0 with seed data <br/> **tone**, **particle**, and **particle_combination** <br/> - dropped tables <br/> **dictionary_entry** <br/> - added more entries|Vanerin|
 
 
 NOTE:
